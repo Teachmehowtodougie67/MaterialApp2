@@ -1,6 +1,5 @@
 import { Component, inject } from '@angular/core';
 import { BreakpointObserver, Breakpoints } from '@angular/cdk/layout';
-import { AsyncPipe } from '@angular/common';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatButtonModule } from '@angular/material/button';
 import { MatSidenavModule } from '@angular/material/sidenav';
@@ -9,6 +8,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { Observable } from 'rxjs';
 import { map, shareReplay } from 'rxjs/operators';
 import { RouterOutlet } from '@angular/router';
+
 
 @Component({
   selector: 'app-main',
@@ -21,6 +21,7 @@ import { RouterOutlet } from '@angular/router';
     MatListModule,
     MatIconModule,
     RouterOutlet,
+
   ]
 })
 export class MainComponent {
